@@ -1,79 +1,79 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="pycodeupdate-svg-banner-title pycodeupdate-svg-banner-desc">
-  <title id="pycodeupdate-svg-banner-title">PyCodeUpdate — Software Update Infrastructure</title>
-  <desc id="pycodeupdate-svg-banner-desc">A geometric brand banner for PyCodeUpdate, featuring its official mark, wordmark, and the tagline “Remote updates. Simplified.” A connected modular composition represents reliable software update delivery, continuity, and integrity.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 320" width="1280" height="320" role="img" aria-labelledby="pycodeupdate-svg-banner-dark-title pycodeupdate-svg-banner-dark-desc">
+  <title id="pycodeupdate-svg-banner-dark-title">PyCodeUpdate — Software Update Infrastructure</title>
+  <desc id="pycodeupdate-svg-banner-dark-desc">A geometric brand banner for PyCodeUpdate, featuring its official mark, wordmark, and the tagline “Remote updates. Simplified.” A connected modular composition represents reliable software update delivery, continuity, and integrity.</desc>
 
   <defs>
-    <clipPath id="pycodeupdate-svg-banner-clip">
+    <clipPath id="pycodeupdate-svg-banner-dark-clip">
       <rect width="1280" height="320" rx="12" />
     </clipPath>
 
     <!-- Surface & Atmospheric Gradients -->
-    <linearGradient id="pycodeupdate-svg-banner-bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
+    <linearGradient id="pycodeupdate-svg-banner-dark-bg" x1="0" y1="0" x2="1280" y2="320" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#070a09" />
       <stop offset="55%" stop-color="#0a100d" />
       <stop offset="100%" stop-color="#0d1511" />
     </linearGradient>
 
-    <radialGradient id="pycodeupdate-svg-banner-logo-glow" cx="140" cy="160" r="135" gradientUnits="userSpaceOnUse">
+    <radialGradient id="pycodeupdate-svg-banner-dark-logo-glow" cx="140" cy="160" r="135" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#5c9962" stop-opacity="0.16" />
       <stop offset="55%" stop-color="#22543a" stop-opacity="0.06" />
       <stop offset="100%" stop-color="#060908" stop-opacity="0" />
     </radialGradient>
 
-    <radialGradient id="pycodeupdate-svg-banner-mosaic-glow" cx="1060" cy="160" r="260" gradientUnits="userSpaceOnUse">
+    <radialGradient id="pycodeupdate-svg-banner-dark-mosaic-glow" cx="1060" cy="160" r="260" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#5c9962" stop-opacity="0.14" />
       <stop offset="65%" stop-color="#193b2a" stop-opacity="0.04" />
       <stop offset="100%" stop-color="#0a100d" stop-opacity="0" />
     </radialGradient>
 
     <!-- Modular Surface Gradients -->
-    <linearGradient id="pycodeupdate-svg-banner-mod-green" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="pycodeupdate-svg-banner-dark-mod-green" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#5c9962" />
       <stop offset="100%" stop-color="#28593d" />
     </linearGradient>
 
-    <linearGradient id="pycodeupdate-svg-banner-mod-deep" x1="0" y1="0" x2="1" y2="1">
+    <linearGradient id="pycodeupdate-svg-banner-dark-mod-deep" x1="0" y1="0" x2="1" y2="1">
       <stop offset="0%" stop-color="#193b2a" />
       <stop offset="100%" stop-color="#0f231a" />
     </linearGradient>
 
     <!-- Accent & Continuity Flow Gradients -->
-    <linearGradient id="pycodeupdate-svg-banner-divider-accent" x1="0" y1="96" x2="0" y2="224" gradientUnits="userSpaceOnUse">
+    <linearGradient id="pycodeupdate-svg-banner-dark-divider-accent" x1="0" y1="96" x2="0" y2="224" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#84be86" stop-opacity="0.95" />
       <stop offset="55%" stop-color="#5c9962" stop-opacity="0.85" />
       <stop offset="100%" stop-color="#28593d" stop-opacity="0.25" />
     </linearGradient>
 
-    <linearGradient id="pycodeupdate-svg-banner-rail-flow-top" x1="280" y1="80" x2="880" y2="80" gradientUnits="userSpaceOnUse">
+    <linearGradient id="pycodeupdate-svg-banner-dark-rail-flow-top" x1="280" y1="80" x2="880" y2="80" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#67a368" stop-opacity="0.45" />
       <stop offset="30%" stop-color="#3c6d4a" stop-opacity="0.22" />
       <stop offset="72%" stop-color="#4b8756" stop-opacity="0.25" />
       <stop offset="100%" stop-color="#7ec080" stop-opacity="0.55" />
     </linearGradient>
 
-    <linearGradient id="pycodeupdate-svg-banner-rail-flow-bottom" x1="280" y1="240" x2="880" y2="240" gradientUnits="userSpaceOnUse">
+    <linearGradient id="pycodeupdate-svg-banner-dark-rail-flow-bottom" x1="280" y1="240" x2="880" y2="240" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#67a368" stop-opacity="0.4" />
       <stop offset="45%" stop-color="#2a4738" stop-opacity="0.2" />
       <stop offset="100%" stop-color="#67a368" stop-opacity="0.45" />
     </linearGradient>
 
-    <linearGradient id="pycodeupdate-svg-banner-delivery-path" x1="880" y1="240" x2="1280" y2="40" gradientUnits="userSpaceOnUse">
+    <linearGradient id="pycodeupdate-svg-banner-dark-delivery-path" x1="880" y1="240" x2="1280" y2="40" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#4b8756" stop-opacity="0.55" />
       <stop offset="50%" stop-color="#7ec080" stop-opacity="0.9" />
       <stop offset="100%" stop-color="#b4e6b5" stop-opacity="0.98" />
     </linearGradient>
 
     <!-- Patterns -->
-    <pattern id="pycodeupdate-svg-banner-arch-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
+    <pattern id="pycodeupdate-svg-banner-dark-arch-hatch" width="8" height="8" patternUnits="userSpaceOnUse" patternTransform="rotate(45)">
       <line x1="0" y1="0" x2="0" y2="8" stroke="#67a368" stroke-opacity="0.28" stroke-width="1" />
     </pattern>
 
-    <pattern id="pycodeupdate-svg-banner-micro-dots" width="20" height="20" patternUnits="userSpaceOnUse">
+    <pattern id="pycodeupdate-svg-banner-dark-micro-dots" width="20" height="20" patternUnits="userSpaceOnUse">
       <circle cx="10" cy="10" r="0.85" fill="#5c9962" fill-opacity="0.12" />
     </pattern>
 
     <!-- Official PyCodeUpdate Logo Gradients (Verbatim) -->
-    <linearGradient id="pycodeupdate-svg-banner-logo-arrow" x1="281.5" y1="91.5" x2="250.5" y2="295.5" gradientUnits="userSpaceOnUse">
+    <linearGradient id="pycodeupdate-svg-banner-dark-logo-arrow" x1="281.5" y1="91.5" x2="250.5" y2="295.5" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#67a368" />
       <stop offset="38%" stop-color="#65a267" />
       <stop offset="56%" stop-color="#4b8756" />
@@ -82,24 +82,24 @@
       <stop offset="100%" stop-color="#1b4333" />
     </linearGradient>
 
-    <linearGradient id="pycodeupdate-svg-banner-logo-bar" x1="195.5" y1="208.5" x2="85.5" y2="306.5" gradientUnits="userSpaceOnUse">
+    <linearGradient id="pycodeupdate-svg-banner-dark-logo-bar" x1="195.5" y1="208.5" x2="85.5" y2="306.5" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#5c9962" />
       <stop offset="50%" stop-color="#508c5b" />
       <stop offset="100%" stop-color="#458255" />
     </linearGradient>
   </defs>
 
-  <g clip-path="url(#pycodeupdate-svg-banner-clip)">
+  <g clip-path="url(#pycodeupdate-svg-banner-dark-clip)">
     <!-- Base Surface & Subtle Depth -->
-    <rect width="1280" height="320" fill="url(#pycodeupdate-svg-banner-bg)" />
-    <rect x="280" y="0" width="600" height="320" fill="url(#pycodeupdate-svg-banner-micro-dots)" />
-    <rect x="740" y="0" width="540" height="320" fill="url(#pycodeupdate-svg-banner-mosaic-glow)" />
+    <rect width="1280" height="320" fill="url(#pycodeupdate-svg-banner-dark-bg)" />
+    <rect x="280" y="0" width="600" height="320" fill="url(#pycodeupdate-svg-banner-dark-micro-dots)" />
+    <rect x="740" y="0" width="540" height="320" fill="url(#pycodeupdate-svg-banner-dark-mosaic-glow)" />
 
     <!-- Structural Modular Bay Grid -->
     <g id="architectural-grid" stroke="#223129" stroke-width="1">
       <!-- Left logo monolith bay background -->
       <rect x="0" y="0" width="280" height="320" fill="#060908" stroke="none" />
-      <rect x="0" y="0" width="280" height="320" fill="url(#pycodeupdate-svg-banner-logo-glow)" stroke="none" />
+      <rect x="0" y="0" width="280" height="320" fill="url(#pycodeupdate-svg-banner-dark-logo-glow)" stroke="none" />
 
       <!-- Major structural verticals -->
       <line x1="280" y1="0" x2="280" y2="320" stroke="#25382e" />
@@ -115,21 +115,21 @@
       <line x1="880" y1="240" x2="1280" y2="240" />
 
       <!-- Center bay architectural baseline guides with directional conduit sheen -->
-      <line x1="280" y1="80" x2="880" y2="80" stroke="url(#pycodeupdate-svg-banner-rail-flow-top)" stroke-width="1" />
-      <line x1="280" y1="240" x2="880" y2="240" stroke="url(#pycodeupdate-svg-banner-rail-flow-bottom)" stroke-width="1" />
+      <line x1="280" y1="80" x2="880" y2="80" stroke="url(#pycodeupdate-svg-banner-dark-rail-flow-top)" stroke-width="1" />
+      <line x1="280" y1="240" x2="880" y2="240" stroke="url(#pycodeupdate-svg-banner-dark-rail-flow-bottom)" stroke-width="1" />
     </g>
 
     <!-- Right Bay: Modular Architectural Geometry Mosaic (80x80 Grid System) -->
     <g id="modular-architecture">
       <!-- Row 1 (y: 0..80) -->
       <rect x="880" y="0" width="80" height="80" fill="#0d1612" />
-      <path d="M 960 0 L 1040 0 L 1040 80 L 960 80 Z" fill="url(#pycodeupdate-svg-banner-arch-hatch)" />
+      <path d="M 960 0 L 1040 0 L 1040 80 L 960 80 Z" fill="url(#pycodeupdate-svg-banner-dark-arch-hatch)" />
       <!-- Quarter-circle architectural vault -->
-      <path d="M 1040 80 L 1040 0 A 80 80 0 0 1 1120 80 Z" fill="url(#pycodeupdate-svg-banner-mod-deep)" />
+      <path d="M 1040 80 L 1040 0 A 80 80 0 0 1 1120 80 Z" fill="url(#pycodeupdate-svg-banner-dark-mod-deep)" />
       <rect x="1120" y="0" width="80" height="80" fill="#12281e" />
       <!-- 45-degree chamfered block echoing logo diagonal -->
       <polygon points="1200,0 1280,0 1280,80 1200,80" fill="#0c1511" />
-      <polygon points="1200,80 1280,0 1280,80" fill="url(#pycodeupdate-svg-banner-mod-green)" fill-opacity="0.78" />
+      <polygon points="1200,80 1280,0 1280,80" fill="url(#pycodeupdate-svg-banner-dark-mod-green)" fill-opacity="0.78" />
 
       <!-- Row 2 (y: 80..160) -->
       <path d="M 880 160 L 880 80 A 80 80 0 0 1 960 160 Z" fill="#173828" />
@@ -138,9 +138,9 @@
       <rect x="974" y="94" width="52" height="52" fill="none" stroke="#5c9962" stroke-opacity="0.48" stroke-width="1" />
       <rect x="988" y="108" width="24" height="24" fill="#4b8756" fill-opacity="0.68" />
       <!-- Accent emerald chamfered module -->
-      <polygon points="1040,160 1120,80 1120,160" fill="url(#pycodeupdate-svg-banner-mod-green)" />
-      <rect x="1120" y="80" width="80" height="80" fill="url(#pycodeupdate-svg-banner-arch-hatch)" />
-      <path d="M 1200 80 L 1280 80 L 1280 160 A 80 80 0 0 1 1200 80 Z" fill="url(#pycodeupdate-svg-banner-mod-deep)" />
+      <polygon points="1040,160 1120,80 1120,160" fill="url(#pycodeupdate-svg-banner-dark-mod-green)" />
+      <rect x="1120" y="80" width="80" height="80" fill="url(#pycodeupdate-svg-banner-dark-arch-hatch)" />
+      <path d="M 1200 80 L 1280 80 L 1280 160 A 80 80 0 0 1 1200 80 Z" fill="url(#pycodeupdate-svg-banner-dark-mod-deep)" />
 
       <!-- Row 3 (y: 160..240) -->
       <rect x="880" y="160" width="80" height="80" fill="#0a120f" />
@@ -151,17 +151,17 @@
       <circle cx="1080" cy="200" r="24" fill="none" stroke="#67a368" stroke-opacity="0.58" stroke-width="1.2" />
       <circle cx="1080" cy="200" r="14" fill="none" stroke="#67a368" stroke-opacity="0.28" stroke-width="1" />
       <circle cx="1080" cy="200" r="5.5" fill="#84be86" fill-opacity="0.92" />
-      <rect x="1120" y="160" width="80" height="80" fill="url(#pycodeupdate-svg-banner-mod-deep)" />
+      <rect x="1120" y="160" width="80" height="80" fill="url(#pycodeupdate-svg-banner-dark-mod-deep)" />
       <polygon points="1120,240 1200,160 1200,240" fill="#4b8756" fill-opacity="0.55" />
       <rect x="1200" y="160" width="80" height="80" fill="#0d1713" />
 
       <!-- Row 4 (y: 240..320) -->
-      <rect x="880" y="240" width="80" height="80" fill="url(#pycodeupdate-svg-banner-arch-hatch)" />
+      <rect x="880" y="240" width="80" height="80" fill="url(#pycodeupdate-svg-banner-dark-arch-hatch)" />
       <rect x="960" y="240" width="80" height="80" fill="#0d1713" />
       <path d="M 1040 240 L 1120 240 L 1120 320 A 80 80 0 0 1 1040 240 Z" fill="#183929" />
       <rect x="1120" y="240" width="80" height="80" fill="#0b1310" />
       <rect x="1136" y="256" width="48" height="48" fill="none" stroke="#5c9962" stroke-opacity="0.38" stroke-width="1" />
-      <rect x="1200" y="240" width="80" height="80" fill="url(#pycodeupdate-svg-banner-mod-deep)" />
+      <rect x="1200" y="240" width="80" height="80" fill="url(#pycodeupdate-svg-banner-dark-mod-deep)" />
 
       <!-- Crisp architectural grid overlay lines -->
       <g stroke="#2a3f34" stroke-opacity="0.65" stroke-width="0.9">
@@ -179,7 +179,7 @@
         <!-- Primary continuous update delivery conduit flowing across modular nodes -->
         <path
           d="M 880 240 L 960 240 A 80 80 0 0 0 1040 160 L 1120 80 L 1200 80 L 1242 38"
-          stroke="url(#pycodeupdate-svg-banner-delivery-path)"
+          stroke="url(#pycodeupdate-svg-banner-dark-delivery-path)"
           stroke-width="1.7"
           stroke-linecap="round"
           stroke-linejoin="round"
@@ -240,7 +240,7 @@
           L 73.7 259.4
           Z
         " />
-        <path fill="url(#pycodeupdate-svg-banner-logo-bar)" d="
+        <path fill="url(#pycodeupdate-svg-banner-dark-logo-bar)" d="
           M 60.5 307
           L 136.5 220
           Q 148.5 208 164.5 208
@@ -249,7 +249,7 @@
           Q 126.5 307 124 307
           Z
         " />
-        <path fill="url(#pycodeupdate-svg-banner-logo-arrow)" d="
+        <path fill="url(#pycodeupdate-svg-banner-dark-logo-arrow)" d="
           M 151.4 305.8
           L 182.5 271.9
           A 87.3 87.3 0 0 0 267.5 184.7
@@ -273,7 +273,7 @@
       <circle cx="280" cy="240" r="2.6" fill="#060908" stroke="#67a368" stroke-width="1.2" />
 
       <!-- Left structural accent bar on the bay divider -->
-      <rect x="278.5" y="108" width="3" height="104" rx="1.5" fill="url(#pycodeupdate-svg-banner-divider-accent)" />
+      <rect x="278.5" y="108" width="3" height="104" rx="1.5" fill="url(#pycodeupdate-svg-banner-dark-divider-accent)" />
 
       <!-- Top rail infrastructure indicator -->
       <g transform="translate(336, 46)">
